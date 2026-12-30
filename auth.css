@@ -1,0 +1,17 @@
+body.locked>.w,body.locked>#fab{display:none}
+#auth{min-height:100vh;min-height:100dvh;display:grid;place-items:center;padding:20px 16px}
+#auth[hidden]{display:none}
+#auth .win{width:100%;max-width:430px;overflow:hidden}
+#auth .bd{padding:20px 22px 24px}
+#auth h1{font-size:40px;text-align:center}
+#auth .th{text-align:center;font-size:20px;font-weight:600;margin:2px 0 14px}
+#auth .art{display:flex;justify-content:center;align-items:flex-end;gap:10px;height:92px;margin-bottom:8px}
+#auth form{display:grid;gap:13px}
+#auth form>.gold{justify-content:center;width:100%}
+#auth .pw{position:relative;margin-top:4px}#auth .pw input{margin:0;padding-right:82px}
+#auth .pw button{position:absolute;right:5px;top:5px;min-height:36px;padding:4px 11px;border-width:2px;font-size:14px}
+#auth .alt{display:flex;flex-wrap:wrap;justify-content:center;gap:0 10px;margin-top:10px}
+#auth .msg{margin:0;min-height:1.55em;font-size:15px;text-align:center}
+#acct{display:flex;align-items:center;gap:8px;flex-wrap:wrap}#acct button{min-height:38px;padding:4px 12px;font-size:14px}
+#acct .st{display:inline-block;background:var(--paper);border:2px solid var(--ink);border-radius:8px;padding:3px 10px;font-size:13px;font-weight:600}
+@media(max-height:560px) and (min-width:700px){#auth .win{max-width:760px}#auth .bd{display:grid;grid-template-columns:1fr 1.3fr;gap:0 26px;align-items:center}}
